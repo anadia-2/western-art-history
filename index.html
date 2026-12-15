@@ -2743,6 +2743,40 @@ idx["Pierre Bonnard"].w.push(["흰 고양이","The White Cat","1894","orsay","Fi
 EN["Pierre Bonnard||The White Cat||1894"]="A white cat arches its back and stretches its long legs in a playfully drawn pose. The simple outlines and flat picture plane show the influence of Japanese prints on Bonnard in his Nabi years.";
 })();
 
+/* v17: Théodore Rousseau (8), Chagall +1, Leighton +1 */
+(function(){
+const real=MOVEMENTS.find(m=>m.id==="realism");
+const at=real.artists.findIndex(a=>a.o==="Jean-François Millet");
+real.artists.splice(at+1,0,{n:"테오도르 루소",o:"Théodore Rousseau",l:"1812–1867",
+ d:"바르비종파를 이끈 풍경화가입니다. 퐁텐블로 숲 가장자리의 바르비종 마을에 머물며 숲과 떡갈나무를 직접 관찰해 그렸습니다. 젊은 시절 살롱에서 거듭 낙선해 '위대한 낙선자'라 불리기도 했습니다.",
+ w:[
+ ["밤나무 가로수길","The Avenue of Chestnut Trees","1837–1840경","louvre","File:Théodore rousseau - L'allée des châtaigniers.jpg",{"tip":"빽빽한 밤나무가 터널처럼 이어진 길을 그렸습니다. 나무 사이로 스며드는 빛과 짙은 그늘의 대비를 눈여겨보세요."}],
+ ["해 질 녘의 겨울 숲","The Forest in Winter at Sunset","1846–1867경","met","File:The Forest in Winter at Sunset MET DP247630.jpg",{"tip":"해 지는 겨울 숲의 앙상한 나무들을 그린 대작입니다. 루소가 20년 가까이 고쳐 그리며 붙들고 있었지만 세상을 떠날 때까지 완성하지 못했습니다."}],
+ ["퐁텐블로 숲 가장자리, 해 질 녘","Edge of the Forest at Fontainebleau, Setting Sun","1848–1850","louvre","File:Théodore Rousseau - Edge of the Forest at Fontainebleau, Setting Sun - WGA20162.jpg",{"tip":"숲 가장자리로 저녁 햇빛이 쏟아져 들어오고, 그 빛 속으로 소 떼가 지나갑니다. 국가의 주문으로 그린 루소의 대표작입니다."}],
+ ["릴아당 숲의 오솔길","An Avenue, Forest of L'Isle-Adam","1849","orsay","File:Théodore rousseau, una strada, foresta dell'Isle-Adam, 1849, 02.JPG",{"tip":"키 큰 나무들이 늘어선 숲길 끝으로 빛이 열리는 장면입니다. 오랜 낙선 끝에 루소가 살롱에서 다시 인정받기 시작한 무렵의 작품입니다."}],
+ ["퐁텐블로 숲, 아침","The Forest of Fontainebleau, Morning","1850","wallace","File:Théodore Rousseau (1812-1867) - The Forest of Fontainebleau, Morning - P283 - The Wallace Collection.jpg",{"tip":"아침 햇빛이 드는 숲속 빈터에 소 떼가 모여 있습니다. 바르비종파 화가들이 즐겨 그린 퐁텐블로 숲의 고요한 아침입니다."}],
+ ["아프르몽의 떡갈나무","Group of Oaks, Apremont","1850–1852","louvre","File:Théodore Rousseau - Oak Grove, Apremont - WGA20167.jpg",{"tip":"퐁텐블로 숲 아프르몽 들판의 오래된 떡갈나무 무리를 그렸습니다. 그늘에서 쉬는 소들과 함께, 나무 한 그루 한 그루를 초상화처럼 꼼꼼하게 묘사했습니다."}],
+ ["봄","Spring","1852경","louvre","File:Le Printemps by Rousseau Louvre RF1450 n1.jpg",{"tip":"물가의 낮은 들판과 나무들 위로 넓은 하늘이 펼쳐진 봄 풍경입니다. 수평으로 길게 깔린 구도가 평온한 분위기를 만듭니다."}],
+ ["몽지라르의 숲 가장자리","The Edge of the Woods at Monts-Girard, Fontainebleau Forest","1852–1854","met","File:The Edge of the Woods at Monts-Girard, Fontainebleau Forest MET DT4574.jpg",{"tip":"구름이 흐르는 넓은 하늘 아래 퐁텐블로 숲 가장자리의 떡갈나무와 오솔길을 그렸습니다. 밝은 하늘과 어두운 숲의 대비가 돋보입니다."}]
+ ]});
+const idx={};MOVEMENTS.forEach(m=>m.artists.forEach(a=>idx[a.o]=a));
+idx["Marc Chagall"].w.push(["산책","The Promenade","1917–1918","russian","x",{"cr":1,"tip":"샤갈이 한 손으로 아내 벨라의 손을 잡고 서 있고, 벨라는 하늘로 둥실 떠올라 있습니다. 결혼 뒤 고향 비텝스크에서 보낸 행복한 시기의 작품입니다."}]);
+idx["Frederic Leighton"].w.push(["무언가 (말 없는 노래)","Lieder ohne Worte","1861경","tateb","File:Frederic Lord, Leighton - Lieder ohne Worte - Google Art Project.jpg",{"tip":"분수 옆에 앉은 소녀가 물소리와 새소리에 귀 기울이는 모습입니다. 멘델스존의 피아노곡 제목을 빌려, 이야기보다 음악 같은 분위기를 전하려 했습니다."}]);
+Object.assign(EN,{
+ "a.Théodore Rousseau":"The leading painter of the Barbizon school. Settling in the village of Barbizon on the edge of the Forest of Fontainebleau, he painted its woods and oaks from direct observation. Rejected again and again by the Salon in his youth, he was nicknamed 'le grand refusé'.",
+ "Théodore Rousseau||The Avenue of Chestnut Trees||1837–1840경":"An avenue of dense chestnut trees runs like a tunnel. Notice the contrast between light filtering through the trees and the deep shade.",
+ "Théodore Rousseau||The Forest in Winter at Sunset||1846–1867경":"A large painting of bare winter trees at sunset. Rousseau kept reworking it for nearly twenty years and it was still unfinished when he died.",
+ "Théodore Rousseau||Edge of the Forest at Fontainebleau, Setting Sun||1848–1850":"Evening sunlight pours in at the edge of the forest as a herd of cattle passes through it. Commissioned by the French state, it is one of Rousseau's key works.",
+ "Théodore Rousseau||An Avenue, Forest of L'Isle-Adam||1849":"A woodland path lined with tall trees opens onto light at the far end. It dates from the time Rousseau began to win recognition at the Salon after years of rejection.",
+ "Théodore Rousseau||The Forest of Fontainebleau, Morning||1850":"Cattle gather in a sunlit clearing in the forest: a quiet morning in the Fontainebleau woods so loved by the Barbizon painters.",
+ "Théodore Rousseau||Group of Oaks, Apremont||1850–1852":"A group of old oaks on the plain of Apremont in the Forest of Fontainebleau, with cattle resting in their shade. Each tree is painted with the care of a portrait.",
+ "Théodore Rousseau||Spring||1852경":"A spring landscape with low meadows and trees by the water under a wide sky. The long horizontal composition gives it a calm mood.",
+ "Théodore Rousseau||The Edge of the Woods at Monts-Girard, Fontainebleau Forest||1852–1854":"Oaks and a path at the edge of the Forest of Fontainebleau under a wide, cloud-filled sky. The bright sky sets off the dark woods.",
+ "Marc Chagall||The Promenade||1917–1918":"Chagall stands holding the hand of his wife Bella, who floats up into the sky. It comes from the happy years after their marriage in his hometown of Vitebsk.",
+ "Frederic Leighton||Lieder ohne Worte||1861경":"A girl sits by a fountain listening to the sound of water and birdsong. Borrowing the title of Mendelssohn's piano pieces, Leighton aimed for a mood like music rather than a story."
+});
+})();
+
 /* Quiz engine (shared by the homepage and the app).
    makeQuiz(cfg) → {enter, restart}
    cfg: box (element), isEN, works ([{id,t,o,an,ak,mkey,mname,mcolor,y,yn,mk,mn,mc,other,img}]),
